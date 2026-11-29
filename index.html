@@ -230,7 +230,7 @@ body.halloween-mode .season-bar:after{content:none}
       return;
     }
     chooseInterest(action);
-  });
+  }));
 
   interestButtons.forEach(btn=>btn.addEventListener('click',()=>chooseInterest(btn.dataset.interest)));
 
@@ -306,7 +306,7 @@ buildDayButton?.addEventListener('click',()=>{
     ? 'Walk when practical · TheBus/Skyline when useful · rideshare when it saves a long wait'
     : 'Compare drive time · transit connections · rideshare pickup time before choosing';
   plannerResult.hidden=false;
-  plannerResult.innerHTML='<h3>'+route.icon+' Your ELARA day plan</h3><div class="route-meta"><b>'+route.label+'</b> · '+area+' · '+time+'</div><div class="route-steps">'+route.stops.map(s=>'<div class="route-step"><b>'+s[0]+'. '+s[1]+'</b><small>'+s[2]+'</small></div>').join('')+'</div><div class="transport-choice"><span>🚶 Walk</span><span>🚌 TheBus</span><span>🚆 Skyline</span><span>🚗 Rideshare</span></div><div class="planner-note">ELARA's first pass is a planning suggestion—not a live booking. Travel times, event hours, reservations and conditions should be checked before you go.</div><div class="route-actions"><button type="button" id="changePlan">← Change my choices</button></div>';
+  plannerResult.innerHTML='<h3>'+route.icon+' Your ELARA day plan</h3><div class="route-meta"><b>'+route.label+'</b> · '+area+' · '+time+'</div><div class="route-steps">'+route.stops.map(s=>'<div class="route-step"><b>'+s[0]+'. '+s[1]+'</b><small>'+s[2]+'</small></div>').join('')+'</div><div class="transport-choice"><span>🚶 Walk</span><span>🚌 TheBus</span><span>🚆 Skyline</span><span>🚗 Rideshare</span></div><div class="planner-note">The first pass is a planning suggestion—not a live booking. Travel times, event hours, reservations and conditions should be checked before you go.</div><div class="route-actions"><button type="button" id="changePlan">← Change my choices</button></div>';
   plannerStatus.textContent='Route built for review. Nothing is booked or purchased.';
   plannerResult.querySelector('#changePlan')?.addEventListener('click',()=>{plannerResult.hidden=true;plannerStatus.textContent='No booking or purchase is made. You choose the route.';plannerArea?.focus();});
   plannerResult.scrollIntoView({behavior:'smooth',block:'nearest'});
