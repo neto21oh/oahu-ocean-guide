@@ -1,15 +1,6 @@
 {
-  "as_of_hawaii": "2026-11-28",
-  "updated_utc": "2026-11-28T22:48:47.722615+00:00",
+  "as_of_hawaii": "2026-11-29",
+  "updated_utc": "2026-11-29T23:09:51.475700+00:00",
   "source_type": "curated official/organizer links, not a live API",
-  "events": [
-    {
-      "title": "Kapolei City Lights Opening Night",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "location": "Kapolei Hale",
-      "url": "https://honolulu.gov/parks",
-      "icon": "🎄"
-    }
-  ]
+  "events": []
 }
